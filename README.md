@@ -15,8 +15,8 @@
 
 <img src="./assets/course-image.jpg">
 
-<p align="center">
-    <a href="https://cognitiveclass.ai/courses/create-a-simple-web-page-with-html-in-10-minutes"> Clique aqui para acessar o programa</a>
+<p align="center" style="padding: 0; margins 0;">
+    <a href="https://cognitiveclass.ai/courses/create-a-simple-web-page-with-html-in-10-minutes"> Clique aqui para acessar o programa.</a>
 </p>
 
 ## 💻 Projeto
@@ -24,7 +24,7 @@
 O programa orienta a criação de uma página web simples, incluindo o documento HTML, as seções head e body, além de cabeçalhos, parágrafos, imagens, listas, tabelas e links.
 
 > [!NOTE]
-> <strong>acesse o projeto online aqui: </strong> [Projeto online](https://linkprojeto.com)
+> <strong>Acesse o projeto online aqui: </strong> [Projeto online.](https://vitorantonio-gn.github.io/Create-a-Simple-Web-Page-with-HTML-in-10-minutes-IBM/)
 
 ## 🚀 Contexto
 
@@ -32,7 +32,7 @@ Você é um desenvolvedor web que foi abordado pelo fã-clube do fundador da IBM
 
 ## 📌 Objetivos
 
-- Criar um novo documento HTML 
+- Criar um novo documento HTML
 - Especificar o DOCTYPE
 - Adicionar os elementos head e body
 - Adicionar um título
