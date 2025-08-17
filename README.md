@@ -24,7 +24,7 @@
 O programa orienta a criação de uma página web simples, incluindo o documento HTML, as seções head e body, além de cabeçalhos, parágrafos, imagens, listas, tabelas e links.
 
 > [!NOTE]
-> <strong>acesse o projeto online aqui: </strong> [Projeto online](https://linkprojeto.com)
+> <strong>acesse o projeto online aqui: </strong> [Projeto online](https://vitorantonio-gn.github.io/Create-a-Simple-Web-Page-with-HTML-in-10-minutes-IBM/)
 
 ## 🚀 Contexto
 
